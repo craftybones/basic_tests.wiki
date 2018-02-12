@@ -1,5 +1,5 @@
 # What are we building?
 
-# [Coding Practices](coding_practices)
+# [Coding Practices](Coding-Practices)
 
 # Basic Assumptions
